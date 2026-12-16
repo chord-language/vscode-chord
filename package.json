@@ -1,0 +1,91 @@
+{
+  "name": "chord",
+  "displayName": "Chord",
+  "description": "Base language support for Chord",
+  "version": "0.1.0",
+  "publisher": "chord-language",
+  "license": "Apache-2.0",
+  "icon": "assets/logo.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chord-language/vscode-chord"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "chord",
+        "aliases": [
+          "Chord",
+          "chord"
+        ],
+        "extensions": [
+          ".chr"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./assets/file-icon.png",
+          "dark": "./assets/file-icon.png"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "chord",
+        "scopeName": "source.chord",
+        "path": "./syntaxes/chord.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "chord",
+        "path": "./snippets/chord.code-snippets"
+      }
+    ],
+    "commands": [
+      {
+        "command": "chord.playFile",
+        "title": "Play Chord File",
+        "category": "Chord",
+        "icon": "$(play)"
+      },
+      {
+        "command": "chord.checkFile",
+        "title": "Check Chord File",
+        "category": "Chord",
+        "icon": "$(check)"
+      }
+    ],
+    "menus": {
+      "editor/title/run": [
+        {
+          "command": "chord.playFile",
+          "group": "navigation@0",
+          "when": "resourceLangId == chord && !isInDiffEditor"
+        },
+        {
+          "command": "chord.checkFile",
+          "group": "navigation@1",
+          "when": "resourceLangId == chord && !isInDiffEditor"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Chord",
+      "properties": {
+        "chord.executablePath": {
+          "type": "string",
+          "default": "chord",
+          "description": "Path to the chord CLI executable"
+        }
+      }
+    }
+  }
+}

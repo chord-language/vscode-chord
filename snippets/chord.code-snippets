@@ -1,0 +1,76 @@
+{
+  "Main Function": {
+    "prefix": "main",
+    "body": [
+      "func main() {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Chord program entry point"
+  },
+  "Note": {
+    "prefix": "note",
+    "body": [
+      "note ${1:Name} {",
+      "\t${2:audible} ${3:float} ${4:field};",
+      "\t$0",
+      "}"
+    ],
+    "description": "Define a Chord note"
+  },
+  "Chord": {
+    "prefix": "chord",
+    "body": [
+      "chord ${1:Name} {",
+      "\tnotes {",
+      "\t\t${2:audible} ${3:Tone} ${4:root};",
+      "\t}",
+      "\t$0",
+      "}"
+    ],
+    "description": "Define a Chord composite type"
+  },
+  "Function": {
+    "prefix": "func",
+    "body": [
+      "func ${1:name}(${2}) ${3:void} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Define a function or method"
+  },
+  "Init": {
+    "prefix": "init",
+    "body": [
+      "init(${1}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Define a constructor init block"
+  },
+  "For Loop": {
+    "prefix": "fori",
+    "body": [
+      "for (int ${1:i} = 0; ${1:i} < ${2:n}; ${1:i} += 1) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "C-style for loop"
+  },
+  "For-In Loop": {
+    "prefix": "forin",
+    "body": [
+      "for (${1:int} ${2:item} in ${3:items}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "For-in loop"
+  },
+  "Print Line": {
+    "prefix": "println",
+    "body": [
+      "println($1);$0"
+    ],
+    "description": "Print line to stdout"
+  }
+}
