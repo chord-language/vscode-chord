@@ -85,7 +85,7 @@
           "match": "\\b(audible|muted|harmonize)\\b"
         },
         {
-          "name": "storage.type.primitive.chord",
+          "name": "support.type.primitive.chord",
           "match": "\\b(int|float|bool|string|char|byte|void)\\b"
         }
       ]
