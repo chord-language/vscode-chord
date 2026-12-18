@@ -2,7 +2,7 @@
   "name": "chord",
   "displayName": "Chord",
   "description": "Base language support for Chord",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "publisher": "chord-language",
   "license": "Apache-2.0",
   "icon": "assets/logo.png",
