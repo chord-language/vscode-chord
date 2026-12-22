@@ -8,6 +8,27 @@
     ],
     "description": "Chord program entry point"
   },
+  "Import Module": {
+    "prefix": "imp",
+    "body": [
+      "import \"$1\";$0"
+    ],
+    "description": "Import a module or local file"
+  },
+  "Named Import": {
+    "prefix": "impf",
+    "body": [
+      "import { $1 } from \"$2\";$0"
+    ],
+    "description": "Import specific symbols from a module"
+  },
+  "Re-Export Import": {
+    "prefix": "reexp",
+    "body": [
+      "audible import { $1 } from \"$2\";$0"
+    ],
+    "description": "Re-export specific symbols from another file"
+  },
   "Note": {
     "prefix": "note",
     "body": [
